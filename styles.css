@@ -1,0 +1,53 @@
+:root{
+    --bg:#071127;
+    --card:#0b1220;
+    --accent:#06b6d4;
+    --muted:#9aa7b2;
+    --glass: rgba(255,255,255,0.03);
+  }
+  
+  *{box-sizing:border-box;margin:0;padding:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+  body{background:linear-gradient(180deg,#071127 0%, #071836 100%); color:#e6f0f6; line-height:1.6;}
+  .container{max-width:1000px;margin:0 auto;padding:24px;}
+  
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0;}
+  .brand{font-size:18px;color:var(--accent);}
+  .cta{color:#fff;background:var(--accent);padding:8px 12px;border-radius:8px;text-decoration:none;}
+  
+  .hero{padding:40px 0;}
+  .hero-content{display:flex;gap:28px;align-items:center;}
+  .hero-text{flex:1;}
+  .hero-text h1{font-size:32px;margin-bottom:12px;}
+  .hero-text p{color:var(--muted);margin-bottom:16px;}
+  .buttons .btn{display:inline-block;margin-right:10px;text-decoration:none;padding:10px 14px;border-radius:8px;}
+  .btn.primary{background:linear-gradient(90deg,#06b6d4,#7c3aed);color:#041022;}
+  .btn.whatsapp{background:#25D366;color:#042022;}
+  
+  .hero-image img{width:320px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+  
+  /* services */
+  .cards{margin-top:28px;}
+  .cards h2{text-align:center;margin-bottom:12px;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
+  .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6);}
+  .card h3{color:var(--accent);margin-bottom:8px;}
+  .card p{color:var(--muted);font-size:14px;}
+  
+  /* about */
+  .about{margin-top:26px;padding:18px;background:var(--glass);border-radius:12px;}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .about ul{color:var(--muted);list-style:disc;margin-left:18px;}
+  
+  /* contact */
+  .contact{margin-top:22px;text-align:center;}
+  .whatsapp-large{display:inline-flex;align-items:center;gap:10px;background:#0f4f2a;padding:10px 16px;border-radius:10px;color:#fff;text-decoration:none;}
+  .note{color:var(--muted);margin-top:8px;font-size:13px;}
+  
+  /* footer */
+  .footer{margin-top:28px;padding:14px 0;text-align:center;color:var(--muted);font-size:14px;}
+  @media (max-width:760px){
+    .hero-content{flex-direction:column-reverse;}
+    .hero-image img{width:100%;}
+    .about-grid{grid-template-columns:1fr;}
+  }
+  
